@@ -1,6 +1,6 @@
 # MY Taste Engine
 
-> **A museum, not a workshop.** This repository is a showcase of a private, local-first recommendation and retrieval system built entirely on the personal data you already own. By law (GDPR/CCPA), tech giants are required to give you your behavioral data. We requested a decade of Spotify streams, Amazon purchases and Prime Video history, YouTube and YouTube Music history, Letterboxd diaries, and Xbox and PlayStation gaming data, unifying them here. This project proves what you can build when you actually ask for it. (A sanitized, synthetic sample database—`taste_sanitized.db`—is included in this repo so you can explore the schema yourself). It is meant to be read as an architecture reference and philosophy document, not deployed as a turnkey product.
+> This repository is a showcase of a private, local-first recommendation and retrieval system built entirely on the personal data you already own. By law (GDPR/CCPA), tech giants are required to give you your behavioral data. We requested a decade of Spotify streams, Amazon purchases and Prime Video history, YouTube and YouTube Music history, Letterboxd diaries, and Xbox and PlayStation gaming data, unifying them here. This project proves what you can build when you actually ask for it. (A sanitized, synthetic sample database—`taste_sanitized.db`—is included in this repo so you can explore the schema yourself). It is meant to be read as an architecture reference and philosophy document, not deployed as a turnkey product.
 
 ## The Philosophy
 
